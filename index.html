@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="在 Windows 上用鼠标和键盘操控安卓设备。查看连接方法，选择一扇传送门，在浏览器里离线改编。">
+<title>Richard的门 · 连接设备与造门工坊</title>
+<link rel="icon" href="studio/assets/mark10.png">
+<style>
+*{box-sizing:border-box}
+:root{font:16px/1.65 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;color:#f6f5f4;background:#09090b;--hint:#b5b4be;--warm:#ffcc98;--hairline:1px solid #ffffff1f}
+body,h1,h2,h3,p,ol{margin:0}
+body{background:radial-gradient(ellipse 44vw 480px at 80% 10%,#31203e66,transparent)}
+a{color:inherit;text-decoration:none;transition:color .2s,background .2s}
+a:hover{color:var(--warm)}
+:focus-visible{outline:3px solid var(--warm);outline-offset:4px}
+img{display:block;max-width:100%}
+header,main,footer{width:min(1160px,90%);margin:auto}
+header,nav,header span,.actions,footer{display:flex;align-items:center;gap:22px}
+header,footer{justify-content:space-between;padding:24px 0}
+header span{gap:10px;font-weight:650;font-size:19px;letter-spacing:-.5px}
+header img{border-radius:10px}
+nav{font-size:14px;color:#dddce1}
+h1,h2{font-size:clamp(32px,4vw,52px);line-height:1.25;letter-spacing:-.035em;text-wrap:balance}
+p,li{color:var(--hint);text-wrap:pretty}
+strong{color:#f6f5f4}
+.small{font-size:13px;letter-spacing:.08em;color:var(--warm);margin-bottom:16px}
+.hero,.workshop{display:grid;grid-template-columns:41fr 59fr;gap:5%;align-items:center;padding:clamp(58px,7vw,105px) 0}
+.hero img,.workshop img{border-radius:20px;border:var(--hairline);width:100%}
+.hero p:not(.small),.workshop p{margin:20px 0 26px;max-width:28em;line-height:1.9}
+.actions{flex-wrap:wrap;gap:15px 23px;font-size:15px;color:var(--warm)}
+.pill{display:inline-flex;align-items:center;justify-content:center;font-weight:600;line-height:1.2;padding:0 23px;min-height:46px;border-radius:99px;background:#ffdbac;color:#15100b}
+.pill:hover{background:#fff0de;color:#15100b}
+section+section,footer{border-top:var(--hairline)}
+#use,#doors{padding:clamp(48px,6vw,88px) 0}
+#use h2,.workshop h2{font-size:clamp(27px,3vw,37px)}
+ol,.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+ol{padding:0;list-style:none;margin-top:30px;gap:5%}
+li{font-size:15px;line-height:1.85}
+li strong{display:block;font-size:18px;margin-bottom:6px}
+li span{font-size:14px;color:var(--warm);font-weight:500;letter-spacing:.06em;margin-right:12px}
+li a{color:var(--warm)}
+#doors{text-align:center}
+#doors>p{margin:16px auto 32px}
+article{overflow:hidden;border:var(--hairline);border-radius:24px;padding:6px 0 18px;background:#111115;background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 11%,#0c0c0e),#101012)}
+article img{width:100%;height:clamp(215px,24vw,320px);object-fit:contain;padding:20px 0 15px;transition:transform .5s}
+article a:first-child{display:block;outline-offset:-5px}
+article a:hover img{transform:scale(1.04)}
+article h3{font-size:22px}
+article p{font-size:13px;margin:4px 0 18px}
+article .pill{font-size:14px;color:var(--accent);background:#ffffff0e;min-height:40px}
+article>a:last-child{font-size:13px;color:#cccad1;display:inline-block;padding:10px 14px}
+article>a:last-child:hover{color:var(--accent)}
+.workshop{grid-template-columns:55fr 45fr}
+footer{font-size:13px;color:var(--hint);flex-wrap:wrap;gap:12px}
+@media(max-width:820px){
+  header{padding:17px 0;gap:10px}header span{font-size:16px;gap:6px}header img{width:28px;height:28px}nav{gap:14px;font-size:13px}
+  .hero,.workshop{grid-template-columns:1fr;gap:32px;text-align:center;padding:38px 0 52px}
+  .hero p:not(.small),.workshop p{margin:18px auto 24px}
+  .hero h1{font-size:clamp(32px,7vw,48px)}.actions,footer{justify-content:center}
+  ol{grid-template-columns:1fr;gap:24px;margin-top:24px}
+  .grid{gap:10px}article{border-radius:18px}article p{letter-spacing:-.05em}
+  article .pill{font-size:13px;padding:0 15px}
+  .workshop div{grid-row:1}
+}
+@media(max-width:610px){
+  .grid{grid-template-columns:1fr;gap:18px}article img{height:300px}
+  nav a:first-child{display:none}.hero img,.workshop img{border-radius:13px}
+}
+@media(max-width:365px){nav a:nth-child(2){display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <span><img width="34" height="34" alt="" src="studio/assets/mark10.png">Richard的门</span>
+  <nav aria-label="主要导航"><a href="#use">连接设备</a><a href="#doors">示例</a><a href="creator/index.html">造门工坊 ↗</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <p class="small">Windows x64　×　Android</p>
+      <h1>一根数据线，<br>用电脑操控手机。</h1>
+      <p>鼠标翻相册，键盘回消息。把修好的照片拖进投屏窗口，手机就收到了。窗口四周的传送门，你也可以自己设计。</p>
+      <div class="actions"><a class="pill" href="#use">连接设备 ↓</a><a href="#doors">挑一扇门 ↓</a></div>
+    </div>
+    <img src="docs/media/doors.jpg" width="1920" height="1080" style="height:auto" alt="落日轨道、寒潮和紫微星图三款门框的效果">
+  </section>
+  <section id="use">
+    <h2>第一次连接</h2>
+    <ol>
+      <li><strong><span>01</span>编译并启动</strong>按 <a href="https://github.com/RichardLin-Lab/richards-door/blob/main/studio/README.md">Windows 构建指南 ↗</a> 编译客户端。在输出目录里运行「Richard的门.exe」。</li>
+      <li><strong><span>02</span>用数据线连接</strong>在安卓手机或平板上开启「开发者选项 → USB 调试」，插线后确认授权。只授权你信任的电脑。</li>
+      <li><strong><span>03</span>打开投屏</strong>在电脑上点「打开投屏」。拖住门框移动窗口，拉四角缩放，右键点门框可以取出手机里的文件。</li>
+    </ol>
+  </section>
+  <section id="doors">
+    <h2>下一扇门，你来设计。</h2>
+    <p>选一个示例，在浏览器里换个颜色，或者叠上自己的画。无需编译，也不用接手机。</p>
+    <div class="grid">
+      <article style="--accent:#ffb270">
+        <a href="creator/index.html#sunset">
+          <img src="docs/media/sunset.png" loading="lazy" alt="落日轨道门框预览">
+          <h3>落日轨道</h3>
+          <p>海上门　/　光轨　/　24 帧</p>
+          <span class="pill">在工坊里改编 ↗</span>
+        </a>
+        <a href="examples/落日轨道.door" download>下载 .door ↓</a>
+      </article>
+      <article style="--accent:#82d2ff">
+        <a href="creator/index.html#frost">
+          <img src="docs/media/frost.png" loading="lazy" alt="寒潮门框预览">
+          <h3>寒潮</h3>
+          <p>碎镜门　/　晶棱　/　24 帧</p>
+          <span class="pill">在工坊里改编 ↗</span>
+        </a>
+        <a href="examples/寒潮.door" download>下载 .door ↓</a>
+      </article>
+      <article style="--accent:#bba1ff">
+        <a href="creator/index.html#nova">
+          <img src="docs/media/nova.png" loading="lazy" alt="紫微星图门框预览">
+          <h3>紫微星图</h3>
+          <p>瞳孔门　/　星图　/　24 帧</p>
+          <span class="pill">在工坊里改编 ↗</span>
+        </a>
+        <a href="examples/紫微星图.door" download>下载 .door ↓</a>
+      </article>
+    </div>
+  </section>
+  <section class="workshop">
+    <img src="docs/media/studio.jpg" alt="离线造门工坊，左侧预览，右侧调整基础门、图案和颜色" loading="lazy">
+    <div>
+      <h2>带走你的门。</h2>
+      <p>在工坊里点「导出 .door」，把文件拖进客户端的「设置 → 传送门」。分享给朋友，也只需要这一个文件。</p>
+      <div class="actions"><a class="pill" href="creator/index.html">打开离线工坊 ↗</a><a href="studio/使用说明.txt">使用说明</a></div>
+    </div>
+  </section>
+</main>
+<footer><span>Richard的门　·　3.18.0 预览版</span><a href="https://github.com/RichardLin-Lab/richards-door">GitHub 源码 ↗</a><span>基于 <a href="https://github.com/Genymobile/scrcpy">scrcpy ↗</a></span></footer>
+</body>
+</html>

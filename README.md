@@ -1,2 +1,79 @@
-# richards-door
-Richard的门 · 一根线，让手机住进电脑。用鼠标和键盘操控安卓手机，拖放传文件，设计自己的传送门。Android mirroring, control and custom portals for Windows. Built on scrcpy.
+<p align="center"><img src="studio/assets/mark10.png" width="76" height="76" alt=""></p>
+<h1 align="center">Richard的门</h1>
+<p align="center"><strong>一根数据线，在电脑上操控安卓手机。</strong><br>
+<sub>Windows x64　×　Android　 ·　 3.18.0 预览版　 ·　 基于 scrcpy</sub></p>
+
+<p align="center">
+  <a href="studio/README.md"><strong>编译客户端</strong></a>　 ·　
+  <a href="studio/使用说明.txt">连接设备</a>　 ·　
+  <a href="studio/工坊说明.md">制作门框</a>　 ·　
+  <a href="FAQ.md">常见问题</a>
+</p>
+
+用鼠标翻手机相册，用键盘回消息，修好的照片直接拖回手机。投屏窗口的边框也能换，九款内置传送门各有自己的开场动画和音效。
+
+[![三种门框示例，从左到右为落日轨道、寒潮和紫微星图](docs/media/doors.jpg)](examples/)
+
+## 从源码开始
+
+```sh
+git clone https://github.com/RichardLin-Lab/richards-door.git
+cd richards-door
+```
+
+- **想在电脑上用手机**　按 [Windows 构建指南](studio/README.md) 准备依赖，依次编译桌面界面、原生客户端和安卓服务。打包后，在输出目录运行 `Richard的门.exe`，保留同目录的 DLL、`assets` 和 `core`。
+- **想先做一扇门**　用浏览器打开源码根目录的 [`index.html`](index.html)，选一个示例进入工坊。无需编译，也不用接手机。
+
+### 第一次连接
+
+1. 在安卓手机或平板上开启「开发者选项 → USB 调试」，用支持数据传输的 USB 线连接电脑。
+2. 在设备上确认调试授权。只授权你信任的电脑。
+3. 回到电脑，点「打开投屏」。想下次插线就投屏，可在「设置 → 画面与声音」中打开自动投屏，并保持程序运行。
+
+| 你想做的事 | 怎么操作 |
+| --- | --- |
+| 移动或缩放窗口 | 拖住门框移动，拉外沿或四角等比缩放 |
+| 把文件发到手机 | 将照片、视频或其他文件拖进投屏窗口。安装 APK 前会再次询问 |
+| 从手机取文件 | 右键点击门框，找到文件后拖到电脑文件夹 |
+| 连接两台设备 | 在主界面顶栏切换设备，分别打开投屏。文件可以从一台拖到另一台 |
+
+<details>
+<summary>无线连接、黑屏与视频通话</summary>
+
+Android 11 及以上可在「无线调试」中使用配对码。手机和电脑必须能互相访问，校园网隔离时可改用 USB。
+
+部分受保护的页面会黑屏，请在手机上操作。视频通话时如果卡顿，可在「画面与声音」里降低画质，或暂时关闭投屏。
+
+[完整使用说明](studio/使用说明.txt)　·　[反馈问题](https://github.com/RichardLin-Lab/richards-door/issues/new?template=bug.md)　·　[私下报告安全问题](SECURITY.md)
+
+</details>
+
+## 做一扇自己的门
+
+在 [离线工坊](creator/index.html) 里选基础门、调颜色、改速度，也可以叠加自己的透明 PNG。导出 `.door`，拖进客户端的「设置 → 传送门」就能用。要和朋友分享，发这一个文件就够了。
+
+[![离线造门工坊，左边预览门框，右边调整图案和颜色](docs/media/studio.jpg)](studio/工坊说明.md)
+
+| [落日轨道](examples/落日轨道.door) | [寒潮](examples/寒潮.door) | [紫微星图](examples/紫微星图.door) |
+| :---: | :---: | :---: |
+| 暖色光轨沿海面流动 | 冰蓝晶棱依次亮起 | 星点绕过四角 |
+| 海上门 · `#ffb16b` | 碎镜门 · `#6dceff` | 瞳孔门 · `#ae9afa` |
+
+[造门指南](studio/工坊说明.md)　·　[示例参数](examples/)　·　[分享你的设计](https://github.com/RichardLin-Lab/richards-door/issues/new?template=door.md)
+
+## 项目结构
+
+| 目录 | 内容 |
+| --- | --- |
+| [`studio/`](studio/) | Windows 界面、门框渲染、主题加载与打包 |
+| [`app/`](app/) · [`server/`](server/) | 基于 scrcpy 的原生客户端与安卓服务端 |
+| [`creator/`](creator/) · [`examples/`](examples/) | 单文件工坊与可以改编的主题 |
+| [`tools/`](tools/) | 主题检查与桌面界面测试 |
+
+[参与开发](CONTRIBUTING.md)　·　[变更记录](CHANGELOG.md)　·　[上游修改](UPSTREAM.md)
+
+感谢 Romain Vimont 和 [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) 的贡献者。本项目基于 scrcpy v5.1 开发。详见 [许可证](LICENSE) 和 [第三方组件与素材说明](THIRD_PARTY_NOTICES.md)。
+
+---
+
+**Richard’s Door** mirrors Android phones and tablets on Windows. Use your mouse and keyboard, drag files in either direction, or design a custom frame in the offline editor. [Build instructions](studio/README.md) and the app interface are in Chinese.

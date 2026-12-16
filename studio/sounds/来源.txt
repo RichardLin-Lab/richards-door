@@ -1,0 +1,74 @@
+﻿Richard的门 · 固定主题音效
+
+作品致敬  /  传送门的设计灵感
+奇异博士传送门    《奇异博士》
+下界传送门        《我的世界》
+Rick的传送门      《瑞克和莫蒂》
+拉链门            《JOJO 的奇妙冒险 黄金之风》
+无限城门          《鬼灭之刃》
+蓝橙双门          《传送门 2》
+瞳孔门            《钢之炼金术师 FULLMETAL ALCHEMIST》
+碎镜门            《瑞奇与叮当 时空跳转》
+海上门            《铃芽之旅》
+
+以上为灵感来源。实际使用的录音、作者及许可见下文。
+
+sling.wav  ←  ignite.wav  CC0
+nether.wav  ←  spell.wav  CC0
+rick.wav  ←  bubble.wav  CC0
+
+以下为 CC0 基础录音。
+
+下列素材的作者在 OpenGameArt 标为 CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+六个新主题使用已有素材剪辑、变速、分轨混合并对齐开门动作，导出为 44.1 kHz 双声道 16 位 PCM。未使用影视或游戏的原版声轨。制作参数见源码 studio/sounds/mix.cjs。
+以下为前三款主题所用的录音。
+
+奇异博士传送门  ·  点火  ·  ignite.wav
+Catching fire  /  themightyglider  /  flame_0.ogg
+https://opengameart.org/content/catching-fire
+原作者另注明使用了 qubodup 的 CC0 录音
+https://freesound.org/people/qubodup/sounds/159725/
+
+下界传送门  ·  魔咒  ·  spell.wav
+Magic Spell SFX  /  JaggedStone  /  magical_1_0.ogg
+https://opengameart.org/content/magic-spell-sfx
+
+Rick的传送门  ·  气泡  ·  bubble.wav
+Bubble Sound Effects  /  BMacZero  /  bubbles-single2.wav
+https://opengameart.org/content/bubble-sound-effects
+
+拉链门 · zipper.wav
+AntumDeluge / Zipper / zipper-1.wav
+https://opengameart.org/content/zipper
+BMacZero / Mechanical Sounds / lightclunk1.wav、squeakyclick1.wav
+https://opengameart.org/content/mechanical-sounds
+
+无限城门 · castle.wav
+bonebrah / Stone Door / stone_door.ogg
+https://opengameart.org/content/stone-door
+rubberduck / 100 CC0 metal and wood SFX / 100-CC0-wood-metal-SFX.zip
+wood_close_01.ogg、wood_close_02.ogg、door_open_01.ogg、wood_squeak_02.ogg
+https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+
+蓝橙双门 · twin.wav
+Kenney / Sci-fi Sounds / sci-fi_sounds.zip / Audio
+forceField_000.ogg、forceField_004.ogg、doorOpen_001.ogg、doorOpen_002.ogg
+https://opengameart.org/content/sci-fi-sounds
+https://kenney.nl/assets/sci-fi-sounds
+
+瞳孔门 · iris.wav
+qubodup / 3 dark magic spells / dark_magic.7z / dark_magic/fout-03.flac
+https://opengameart.org/content/3-dark-magic-spells
+
+碎镜门 · shards.wav
+Till Behrend (TinyWorlds) / Glass Break / glass_breaking.wav
+https://opengameart.org/content/glass-break
+
+海上门 · sea.wav
+jasinski、qubodup / Beach Ocean Waves / wave_03_cc0-18363__jasinski__alkaibeach.flac
+https://opengameart.org/content/beach-ocean-waves
+rubberduck / 100 CC0 metal and wood SFX / door_open_01.ogg、wood_squeak_01.ogg
+https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+BMacZero / Mechanical Sounds / lightclunk1.wav
+https://opengameart.org/content/mechanical-sounds

@@ -1,0 +1,16 @@
+build/
+/dist/
+/build-*/
+/build_*/
+/release-*/
+.idea/
+.gradle/
+/x/
+local.properties
+/scrcpy-server
+
+# Local campaign materials
+/docs/media/*.mp4
+/docs/media/cover.jpg
+/docs/media/*.gif
+/docs/media/README.md

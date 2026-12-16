@@ -1,0 +1,23 @@
+name: Door format
+on:
+  pull_request:
+    paths:
+      - 'examples/**'
+      - 'creator/**'
+      - 'studio/**'
+      - 'tools/**'
+      - '.github/workflows/doors.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  open-examples:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Read the sample packs with the Windows loader
+        shell: pwsh
+        run: ./tools/Test-Doors.ps1

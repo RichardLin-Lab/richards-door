@@ -1,0 +1,12 @@
+*.door binary
+*.ttf binary
+*.ico binary
+*.bin binary
+*.wav binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.html text eol=lf
+*.ps1 text eol=lf
+gradlew text eol=lf
