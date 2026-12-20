@@ -1,0 +1,56 @@
+diff --git a/studio/Settings.cs b/studio/Settings.cs
+index b09ba33..ddf96f8 100644
+--- a/studio/Settings.cs
++++ b/studio/Settings.cs
+@@ -214,7 +214,7 @@ internal sealed partial class Studio {
+         var appMark=new Image{Width=61,Height=61,Margin=new Thickness(0,0,15,0)};
+         appMark.SetBinding(Image.SourceProperty,new System.Windows.Data.Binding("Source"){Source=Get<Image>("Mark")});
+         stamp.Children.Add(appMark);
+-        var brand=new StackPanel();brand.Children.Add(title);brand.Children.Add(T("3.18.0    /    Windows x64",13,dim));stamp.Children.Add(brand);
++        var brand=new StackPanel();brand.Children.Add(title);brand.Children.Add(T("3.17.0    /    Windows x64",13,dim));stamp.Children.Add(brand);
+         panes[4].Children.Add(stamp);
+         panes[4].Children.Add(Rows(0,SettingLine("\uE943","开源许可",Link("查看  ↗",()=>Open(Path.Combine(Bridge.Bin,"LICENSE.txt")))),
+             SettingLine("\uE8D6","音效来源",Link("查看  ↗",()=>Open(Path.Combine(Bridge.Bin,"sounds","来源.txt")))),
+diff --git a/studio/Studio.cs b/studio/Studio.cs
+index 3a77b51..bb4a357 100644
+--- a/studio/Studio.cs
++++ b/studio/Studio.cs
+@@ -19,9 +19,9 @@ using Microsoft.Win32;
+ [assembly: AssemblyTitle("Richard的门")]
+ [assembly: AssemblyProduct("Richard的门")]
+ [assembly: AssemblyDescription("安卓手机与平板投屏、文件投送")]
+-[assembly: AssemblyVersion("3.18.0.0")]
+-[assembly: AssemblyFileVersion("3.18.0.0")]
+-[assembly: AssemblyInformationalVersion("3.18.0")]
++[assembly: AssemblyVersion("3.17.0.0")]
++[assembly: AssemblyFileVersion("3.17.0.0")]
++[assembly: AssemblyInformationalVersion("3.17.0")]
+ 
+ internal sealed partial class Studio {
+     Window w;
+@@ -495,7 +495,7 @@ internal sealed partial class Studio {
+             string msg=studio.w!=null&&studio.w.IsLoaded?"Richard的门运行时发生错误。":"Richard的门未能正常启动。";
+             try{
+                 var file=Path.Combine(Path.GetTempPath(),"YingZhou-startup.log");
+-                File.WriteAllText(file,DateTime.Now.ToString("s")+"  3.18.0\n"+ex);
++                File.WriteAllText(file,DateTime.Now.ToString("s")+"  3.17.0\n"+ex);
+                 msg+="\n错误日志已保存至 "+file;
+             }catch(IOException){}catch(UnauthorizedAccessException){}
+             MessageBox.Show(msg+"\n"+ex.Message,"Richard的门");
+diff --git a/studio/Transit.cs b/studio/Transit.cs
+index 268c508..61eb641 100644
+--- a/studio/Transit.cs
++++ b/studio/Transit.cs
+@@ -68,12 +68,6 @@ internal sealed partial class Studio {
+         kitList=new ComboBox{MinWidth=110,MaxWidth=205};
+         var tools=Row();
+         tools.Children.Add(kitList);
+-        var editor=Path.Combine(DoorType.Assets,"DoorStudio.html");
+-        if(File.Exists(editor)){
+-            var make=Link("制作",()=>Open(editor));
+-            make.Margin=new Thickness(12,0,0,0);tools.Children.Add(make);
+-            kitList.MaxWidth=155;
+-        }
+         var load=Link("导入",()=>{
+             var dialog=new OpenFileDialog{InitialDirectory=DoorType.Assets,Filter="传送门主题|*.door",Title="导入传送门"};
+             if(dialog.ShowDialog(w)==true)InstallKit(dialog.FileName);
