@@ -1,7 +1,12 @@
 <p align="center"><img src="studio/assets/mark10.png" width="76" height="76" alt=""></p>
 <h1 align="center">Richard的门</h1>
 <p align="center"><strong>一根数据线，在电脑上操控安卓手机。</strong><br>
-<sub>Windows x64　×　Android　 ·　 3.18.0 预览版　 ·　 基于 scrcpy</sub></p>
+<sub>Windows x64　×　Android　 ·　 3.17.0 桌面安装版　 ·　 基于 scrcpy</sub></p>
+
+<p align="center">
+  <a href="https://github.com/RichardLin-Lab/richards-door/releases/download/v3.17.0-desktop.1/RichardsDoor-3.17.0-Setup-x64.exe"><strong>↓　下载 Windows 安装程序　·　47.1 MB</strong></a>
+ 　&nbsp; <a href="https://github.com/RichardLin-Lab/richards-door/releases/tag/v3.17.0-desktop.1">发行说明与校验值</a>
+</p>
 
 <p align="center">
   <a href="studio/README.md"><strong>编译客户端</strong></a>　 ·　
@@ -10,7 +15,15 @@
   <a href="FAQ.md">常见问题</a>
 </p>
 
-用鼠标翻手机相册，用键盘回消息，修好的照片直接拖回手机。投屏窗口的边框也能换，九款内置传送门各有自己的开场动画和音效。
+用鼠标翻手机相册，用键盘回消息，修好的照片直接拖回手机。桌面版内置 12 扇门，每一扇都有自己的入场动画和音效。
+
+## 下载和安装
+
+1. [下载单个 EXE 安装器](https://github.com/RichardLin-Lab/richards-door/releases/download/v3.17.0-desktop.1/RichardsDoor-3.17.0-Setup-x64.exe)。适用于 Windows x64，需 .NET Framework 4.8，安装器尚未签名。
+2. 选择安装位置和是否创建桌面快捷方式，点击「立即安装」。无需解压，安装时无需联网。
+3. 安装完成后打开「Richard的门」。需要卸载时，在 Windows 设置的「应用」中找到它即可。
+
+**版本怎么选？** 想用通灵术、神威和飞雷神，请下载上面的 **3.17.0 桌面安装版**。3.18.0 是此前发布的工坊预览版，主分支保留了它的「制作」入口和九款基础音效。两个版本的区别见 [安装器说明](installer/README.md)。
 
 [![三种门框示例，从左到右为落日轨道、寒潮和紫微星图](docs/media/doors.jpg)](examples/)
 
@@ -21,7 +34,7 @@ git clone https://github.com/RichardLin-Lab/richards-door.git
 cd richards-door
 ```
 
-- **想在电脑上用手机**　按 [Windows 构建指南](studio/README.md) 准备依赖，依次编译桌面界面、原生客户端和安卓服务。打包后，在输出目录运行 `Richard的门.exe`，保留同目录的 DLL、`assets` 和 `core`。
+- **想自己编译**　按 [Windows 构建指南](studio/README.md) 准备依赖，依次编译桌面界面、原生客户端和安卓服务。打包后，在输出目录运行 `Richard的门.exe`，保留同目录的 DLL、`assets` 和 `core`。
 - **想先做一扇门**　用浏览器打开源码根目录的 [`index.html`](index.html)，选一个示例进入工坊。无需编译，也不用接手机。
 
 ### 第一次连接
